@@ -1,0 +1,96 @@
+# Russian translation for Auto PiP Manager
+# Copyright (C) 2026
+msgid ""
+msgstr ""
+"Project-Id-Version: auto-pip-manager-never-focus@saint.local\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Behaviour"
+msgstr "Поведение"
+
+msgid "Always on Top"
+msgstr "Поверх всех окон"
+
+msgid "Keep PiP window above all other windows"
+msgstr "Держать PiP-окно поверх всех остальных окон"
+
+msgid "Always Visible on All Workspaces"
+msgstr "Показывать на всех рабочих столах"
+
+msgid "Show PiP window on every workspace"
+msgstr "Отображать PiP-окно на каждом рабочем столе"
+
+msgid "Never in Focus"
+msgstr "Не держать PiP в фокусе"
+
+msgid "Return keyboard focus to another window after PiP takes it"
+msgstr "Возвращать фокус клавиатуры другому окну после переключения на PiP"
+
+msgid "Do Not Show on Overview"
+msgstr "Не показывать в обзоре"
+
+msgid "Keep PiP out of workspace previews and thumbnails"
+msgstr "Скрывать PiP в превью и миниатюрах рабочих столов"
+
+msgid "Window Position"
+msgstr "Расположение окна"
+
+msgid "Corner"
+msgstr "Угол экрана"
+
+msgid "Top Left"
+msgstr "Слева-Вверху"
+
+msgid "Top Right"
+msgstr "Справа-Вверху"
+
+msgid "Bottom Right"
+msgstr "Справа-Снизу"
+
+msgid "Bottom Left"
+msgstr "Слева-Снизу"
+
+msgid "Offset"
+msgstr "Отступ"
+
+msgid "Distance from the screen corner in pixels"
+msgstr "Расстояние от угла экрана в пикселях"
+
+msgid "Scroll down over PiP to move clockwise and up to move counterclockwise. Drag to save a new starting corner."
+msgstr "Прокрутите вниз над окном PiP для перемещения по часовой стрелке, вверх — против часовой. Перетащите окно, чтобы сохранить новый начальный угол."
+
+msgid "General"
+msgstr "Общие"
+
+msgid "Automatic PiP"
+msgstr "Автоматический PiP"
+
+msgid "Window Size"
+msgstr "Размер окна"
+
+msgid "Both dimensions must fit within this percentage of the usable screen. Enlarge either dimension by five percentage points past the limit to leave PiP."
+msgstr "Ширина и высота окна не должны превышать указанный процент рабочей области экрана. Чтобы выйти из режима PiP, увеличьте ширину или высоту более чем на пять процентных пунктов сверх порога."
+
+msgid "Maximum Width and Height (%)"
+msgstr "Максимальная ширина и высота (%)"
+
+msgid "Apps"
+msgstr "Приложения"
+
+msgid "Small windows from these apps enter PiP automatically. Browser PiP works independently."
+msgstr "Небольшие окна этих приложений автоматически переходят в режим PiP. Режим PiP в браузерах работает независимо."
+
+msgid "Add an App"
+msgstr "Добавить приложение"
+
+msgid "Installed Apps"
+msgstr "Установленные приложения"
+
+msgid "All installed apps have been added."
+msgstr "Все установленные приложения уже добавлены."
+
+msgid "Remove App"
+msgstr "Удалить приложение"
